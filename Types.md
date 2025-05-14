@@ -1,4 +1,4 @@
-# `types`
+# [`types`](../tree/toolkit/types)
 General-Purpose TypeScript Helper Types.
 
 - [`IsAny<T>`](#isany)
