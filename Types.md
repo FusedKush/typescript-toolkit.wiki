@@ -1,8 +1,8 @@
 # [`types`](../tree/toolkit/types)
 General-Purpose TypeScript Helper Types.
 
-- [`IsAny<T>`](#isany)
-- [`UnionToIntersection<U>`](#uniontointersection)
+- [`IsAny`](#isany)
+- [`UnionToIntersection`](#uniontointersection)
 
 <br>
 
