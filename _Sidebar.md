@@ -1,4 +1,4 @@
-# Toolkit API
+# TypeScript Toolkit API
 - [`types`](types)
-  - [`IsAny`](types#typesisany)
-  - [`UnionToIntersection`](types#typesuniontointersection)
+  - [`IsAny<T>`](types#typesisany)
+  - [`UnionToIntersection<U>`](types#typesuniontointersection)
