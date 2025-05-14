@@ -1,12 +1,12 @@
 # `types`
 General-Purpose TypeScript Helper Types.
 
-- [`types/isAny`](#typesisany)
-- [`UnionToIntersection`](#typesuniontointersection)
+- [`IsAny<T>`](#typesisany)
+- [`UnionToIntersection<U>`](#typesuniontointersection)
 
 <br>
 
-## `types/isAny`
+## `isAny`
 ```ts
 type IsAny <T> = boolean;
 ```
@@ -20,7 +20,7 @@ Determine if the given type is `any`.
 
 <br>
 
-## `types/unionToIntersection`
+## `unionToIntersection`
 ```ts
 type UnionToIntersection <U> = any;
 ```
