@@ -1,4 +1,4 @@
-# [`types`](../tree/toolkit/types)
+# [`types`](../tree/main/toolkit/types)
 General-Purpose TypeScript Helper Types.
 
 - [`BaseType`](#basetype)
