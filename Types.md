@@ -7,7 +7,7 @@ General-Purpose TypeScript Helper Types.
 
 <br>
 
-## [`baseTypes`](..tree/main/toolkit/types/baseTypes)
+## [`baseTypes`](../tree/main/toolkit/types/baseTypes)
 ### BaseType
 ```ts
 type BaseType <TypeStringT extends BaseTypeString = never> = string | number | bigint | boolean | symbol | object | any[] | ((...args: any[]) => any) | null | undefined;
