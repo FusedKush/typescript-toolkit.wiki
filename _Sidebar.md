@@ -3,5 +3,7 @@
 
 [API Documentation](#api-documentation)
 - [`types`](types)
+  - [`BaseType`](#types#basetypes)
+  - [`BaseTypeString`](#types#basetypes)
   - [`IsAny`](types#isany)
   - [`UnionToIntersection`](types#uniontointersection)
