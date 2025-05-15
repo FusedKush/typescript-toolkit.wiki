@@ -16,19 +16,19 @@ The _Base Types_ from which all types are derived.
 
 These types are a **superset** of the types recognized by the [`typeof` operator](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Operators/typeof).
 
-The `string`-based variant of this type is `BaseTypeString`.
+The `string`-based variant of this type is [BaseTypeString](#basetypestring).
 
 #### Template Parameters
-- `TypeStringT`: An optional `BaseTypeString` or union of `BaseTypeString` members used to determine which _Base Types_ should be returned.
+- `TypeStringT`: An optional [BaseTypeString](#basetypestring) or union of `BaseTypeString` members used to determine which _Base Types_ should be returned.
 
 If omitted or `never`, a union of all of the _Base Types_ will be returned.
 
 #### Returns
 A union of _Base Types_.
 
-If `TypeStringT` contains a `BaseTypeString` or union of `BaseTypeString` members, a union containing all of the corresponding _Base Types_ will be returned.
+If `TypeStringT` contains a [BaseTypeString](#basetypestring) or union of `BaseTypeString` members, a union containing all of the corresponding _Base Types_ will be returned.
 
-If `TypeStringT` is `never` or the entire `BaseTypeString` union, a union of all of the _Base Types_ will be returned.
+If `TypeStringT` is `never` or the entire [BaseTypeString](#basetypestring) union, a union of all of the _Base Types_ will be returned.
 
 <br>
 
@@ -38,19 +38,19 @@ type BaseTypeString <TypeT extends BaseType = any> = "string" | "number" | "bigi
 ```
 The `string` values corresponding to each of the _Base Types_ from which all types are derived.
 
-This is the `string`-based variant of the `BaseType` type.
+This is the `string`-based variant of the [BaseType](#basetype) type.
 
 #### Template Parameters
-- `TypeT`: An optional `BaseType` or union of `BaseType` members used to determine which _Base Types_ should be returned.
+- `TypeT`: An optional [BaseType](#basetype) or union of `BaseType` members used to determine which _Base Types_ should be returned.
 
 If omitted or `any`, a union of all of the Base Type `string` members will be returned.
 
 #### Returns
 A union of Base Type `string` members.
 
-If `TypeT` contains a `BaseType` or union of `BaseType` members, a union containing all of the corresponding Base Type `string` members will be returned.
+If `TypeT` contains a [BaseType](#basetype) or union of `BaseType` members, a union containing all of the corresponding Base Type `string` members will be returned.
 
-If `TypeT` is `never` or the entire `BaseType` union, a union of all of the Base Type `string` members will be returned.
+If `TypeT` is `never` or the entire [BaseType](#basetype) union, a union of all of the Base Type `string` members will be returned.
 
 <br>
 
