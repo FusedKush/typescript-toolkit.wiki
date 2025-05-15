@@ -1,7 +1,8 @@
 # [`types`](../tree/toolkit/types)
 General-Purpose TypeScript Helper Types.
 
-- [`baseTypes`](#basetypes)
+- [`BaseType`](#basetype)
+- [`BaseTypeString`](#basetypestring)
 - [`IsAny`](#isany)
 - [`UnionToIntersection`](#uniontointersection)
 
