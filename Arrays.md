@@ -2,7 +2,7 @@
 Utility tools for working with [Dynamic-Length Arrays](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array).
 
 - [`ArrayifyType`](#arrayifytype)
-- [`arrayify()`](arrayify-1)
+- [`arrayify()`](#arrayify-1)
 
 <br>
 
