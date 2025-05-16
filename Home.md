@@ -10,4 +10,5 @@ For information about filing issues, submitting suggestions, or reporting securi
 
 
 ## API Documentation
+- [`arrays`](arrays): Utility tools for working with [Dynamic-Length Arrays](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array).
 - [`types`](types): General-Purpose TypeScript Helper Types.
