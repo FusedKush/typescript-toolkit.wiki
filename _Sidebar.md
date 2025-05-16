@@ -3,8 +3,10 @@
 
 [API Documentation](./#api-documentation)
 - [`arrays`](arrays)
+  - [`ArrayifyType`](arrays#arrayifytype)
+  - [`arrayify()`](arrays#arrayify-1)
 - [`types`](types)
-  - [`BaseType`](#types#basetypes)
-  - [`BaseTypeString`](#types#basetypes)
+  - [`BaseType`](types#basetypes)
+  - [`BaseTypeString`](types#basetypes)
   - [`IsAny`](types#isany)
   - [`UnionToIntersection`](types#uniontointersection)
