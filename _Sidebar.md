@@ -5,6 +5,7 @@
 - [`arrays`](arrays)
   - [`ArrayifyType`](arrays#arrayifytype)
   - [`arrayify()`](arrays#arrayify-1)
+  - [`toListString()`](arrays#toliststring)
 - [`types`](types)
   - [`BaseType`](types#basetypes)
   - [`BaseTypeString`](types#basetypes)
