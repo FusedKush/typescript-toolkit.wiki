@@ -118,10 +118,19 @@ To add a new Namespace used to group several related tools together to the TypeS
 7. Update the Parent Namespace Index File (`/toolkit/NAMESPACE/index.ts`) and add the following line to the file:
 
    ```ts
-   export * as TOOL_NAME from "./TOOL_NAME/index.js";
+   export * from "./TOOL_NAME/index.js";
    ```
    
    replacing `TOOL_NAME` with the name of the new tool.
+
+8. Update the Parent Namespace `README.md` and add a link to the tool directory:
+
+   ```
+   ## Tool List
+   - [`TOOL_NAME`](TOOL_NAME): A short description for TOOL_NAME.
+   ```
+
+   Additionally, the examples can be updated to include code snippets from the new tool, if desired and appropriate.
 
 8. Update the `exports` section of [`package.json`](../blob/main/package.json) and _add an entry_ for the new tool **beneath** the entry for the *Parent Namespace*:
 
