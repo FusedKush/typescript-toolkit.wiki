@@ -1,10 +1,16 @@
 # [`types`](../tree/main/toolkit/types)
 General-Purpose TypeScript Helper Types.
 
-- [`BaseType`](#basetype)
-- [`BaseTypeString`](#basetypestring)
-- [`IsAny`](#isany)
-- [`UnionToIntersection`](#uniontointersection)
+- [`types/baseTypes`](#basetypes)
+  - [`BaseType`](#basetype)
+  - [`BaseTypeString`](#basetypestring)
+  - [`getBaseType()`](#getbasetype)
+  - [`isBaseType()`](#isbasetype)
+  - [`assertBaseType()`](#assertBaseType)
+- [`types/isAny`](#isany)
+  - [`IsAny`](#isany-1)
+- [`types/unionToIntersection`](#uniontointersection)
+  - [`UnionToIntersection`](#uniontointersection-1)
 
 <br>
 
@@ -52,6 +58,71 @@ A union of Base Type `string` members.
 If `TypeT` contains a [BaseType](#basetype) or union of `BaseType` members, a union containing all of the corresponding Base Type `string` members will be returned.
 
 If `TypeT` is `never` or the entire [BaseType](#basetype) union, a union of all of the Base Type `string` members will be returned.
+
+<br>
+
+### getBaseType
+```ts
+function getBaseType <T extends BaseType> ( x: T ): BaseTypeString<T>;
+// function getBaseType ( x: BaseType ): BaseTypeString;
+```
+Get the [BaseType](#basetype) of the given value.
+
+#### Template Parameters
+- `T`: The type of the specified value.
+
+#### Function Parameters
+- `x`: The value being evaluated.
+
+#### Returns
+A [BaseTypeString](#basetypestring) corresponding to the [BaseType](#basetype) of `x`.
+
+<br>
+
+### isBaseType
+```ts
+function isBaseType <TypesT extends BaseTypeString | BaseTypeString[]> (
+    x: BaseType,
+    types: TypesT
+): x is BaseType<TypesT extends BaseTypeString[] ? TypesT[number] : TypesT>;
+// function getBaseType ( x: BaseType, types: BaseTypeString | BaseTypeString[] ): boolean;
+```
+Check if the given value is of any of the specified {@link BaseType}s.
+
+#### Template Parameters
+- `TypesT`: The type of the `types` argument.
+
+#### Function Parameters
+- `x`: The value being evaluated.
+- `types`: The [BaseTypeString](#basetypestring) or an array of `BaseTypeString`s corresponding to the [BaseType](#basetype)(s) to check for.
+
+#### Returns
+`true` if `x` is of the specified [BaseType](#basetype)(s) or `false` if it is not.
+
+<br>
+
+### assertBaseType
+```ts
+function assertBaseType <TypesT extends BaseTypeString | BaseTypeString[]> (
+    x: BaseType,
+    types: TypesT
+): x is BaseType<TypesT extends BaseTypeString[] ? TypesT[number] : TypesT>;
+// function assertBaseType ( x: BaseType, types: BaseTypeString | BaseTypeString[] ): true;
+```
+Assert the given value is of any of the specified [BaseType](#basetype)s and throw a [TypeError](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/TypeError) if it is not.
+
+#### Template Parameters
+- `TypesT`: The type of the `types` argument.
+
+#### Function Parameters
+- `x`: The value being evaluated.
+- `types`: The [BaseTypeString](#basetypestring) or an array of `BaseTypeString`s corresponding to the [BaseType](#basetype)(s) to check for.
+
+#### Returns
+`true` if `x` is of the specified [BaseType](#basetype)(s).
+
+#### Throws
+A [TypeError](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/TypeError) if `x` is not of the specified [BaseType](#basetype)(s).
 
 <br>
 
