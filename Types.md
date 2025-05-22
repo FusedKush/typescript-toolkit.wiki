@@ -87,7 +87,7 @@ function isBaseType <TypesT extends BaseTypeString | BaseTypeString[]> (
 ): x is BaseType<TypesT extends BaseTypeString[] ? TypesT[number] : TypesT>;
 // function getBaseType ( x: BaseType, types: BaseTypeString | BaseTypeString[] ): boolean;
 ```
-Check if the given value is of any of the specified {@link BaseType}s.
+Check if the given value is of any of the specified [BaseType](#basetype)s.
 
 #### Template Parameters
 - `TypesT`: The type of the `types` argument.
